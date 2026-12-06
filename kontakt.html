@@ -28,7 +28,7 @@
 <main id="inhalt" tabindex="-1">
 
 <div class="wrap">
-  <div class="page-head"><h1>Kontakt</h1><p class="lead">Fragen zu Tarifen, Rechnungen oder Barrierefreiheit? Wir antworten in der Regel innerhalb eines Werktags.</p></div>
+  <div class="page-head"><h1>Kontakt</h1><p class="lead">Hier finden Sie die Kontaktdaten des fiktiven Unternehmens. Im Formular können Sie ausprobieren, wie Sie eine Frage zu Tarifen, Rechnungen oder Barrierefreiheit stellen würden.</p></div>
   <div class="grid grid-2" style="align-items:start">
     <section class="card" aria-labelledby="direkt-titel">
       <h2 id="direkt-titel" style="margin-top:0">Direkt erreichen</h2>
@@ -41,7 +41,7 @@
       <p>Montag bis Freitag, 9 bis 17 Uhr (außer an österreichischen Feiertagen).</p>
       <h3>Datenschutz-Anfragen</h3>
       <p><a href="mailto:datenschutz@quendel.example">datenschutz@quendel.example</a></p>
-      <p class="small muted">Wir binden bewusst keine Kartendienste von Drittanbietern ein. So werden beim Aufruf dieser Seite keine Daten an Dritte übertragen.</p>
+      <p class="small muted">Ein Kartendienst ist auf dieser Seite nicht eingebunden.</p>
     </section>
     <section aria-labelledby="formular-titel">
       <h2 id="formular-titel" style="margin-top:0">Nachricht senden</h2>
@@ -55,12 +55,12 @@
             <option value="">Bitte wählen</option><option value="free">Kostenloses Konto (Free)</option><option>Frage zu Tarifen</option><option>Rechnung &amp; Zahlung</option><option>Technischer Support</option><option>Barrierefreiheit</option><option>Datenschutz</option><option>Sonstiges</option>
           </select><p class="field-error" id="k-betreff-fehler"></p></div>
         <div class="field"><label for="k-nachricht">Nachricht</label><span class="hint" id="k-nachricht-hinweis">Mindestens 10 Zeichen.</span><textarea id="k-nachricht" name="nachricht" minlength="10" required aria-describedby="k-nachricht-hinweis k-nachricht-fehler"></textarea><p class="field-error" id="k-nachricht-fehler"></p></div>
-        <p class="small muted">Wir verwenden Ihre Angaben nur zur Beantwortung Ihrer Anfrage. Details in der <a href="datenschutz.html#kontakt">Datenschutzerklärung</a>.</p>
+        <p class="small muted">In dieser Demo werden Ihre Angaben nur im Browser geprüft und nicht gesendet. Details finden Sie in der <a href="datenschutz.html#kontakt">Datenschutzerklärung</a>.</p>
         <p><button type="submit" class="btn btn-primary">Nachricht senden</button></p>
       </form>
       <div id="kontakt-erfolg" class="success" tabindex="-1" hidden>
-        <h2>Danke für Ihre Nachricht!</h2>
-        <p>Demo-Hinweis: Das Formular ist gemockt – Ihre Nachricht wurde weder versendet noch gespeichert.</p>
+        <h2>Danke fürs Ausprobieren</h2>
+        <p>Das Absenden wurde nur simuliert. Ihre Nachricht wurde nicht versendet und nicht gespeichert. Sie erhalten deshalb keine Antwort.</p>
       </div>
     </section>
   </div>
@@ -75,7 +75,7 @@
     <div class="footer-grid">
       <div>
         <h2>Quendel Software GmbH</h2>
-        <p>Zeiterfassung und Projektabrechnung für Selbstständige und kleine Teams – entwickelt in Wien.</p>
+        <p>Zeiterfassung und Projektabrechnung für Selbstständige und kleine Teams. Entwickelt in Wien.</p>
         <p>Beispielgasse 12/3<br>1040 Wien, Österreich</p>
       </div>
       <nav aria-label="Rechtliches">
@@ -104,10 +104,10 @@
 </footer>
 <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
 <dialog class="consent" id="consent-dialog" aria-labelledby="consent-titel" aria-describedby="consent-text">
-  <h2 id="consent-titel">Ihre Privatsphäre-Einstellungen</h2>
-  <p id="consent-text">Wir speichern technisch notwendige Informationen (Warenkorb, diese Auswahl) in Ihrem Browser. Mit Ihrer Einwilligung nutzen wir zusätzlich ein datensparsames Statistik-Tool, um unseren Shop zu verbessern. Die Einwilligung können Sie jederzeit über „Cookie-Einstellungen“ im Fußbereich widerrufen. Details in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
-  <div class="choice"><input type="checkbox" id="consent-notwendig" checked disabled><label for="consent-notwendig"><strong>Notwendig</strong> – immer aktiv (Warenkorb, Einwilligungsstatus)</label></div>
-  <div class="choice"><input type="checkbox" id="consent-statistik"><label for="consent-statistik"><strong>Statistik</strong> – anonymisierte Reichweitenmessung (Demo, keine Datenübertragung)</label></div>
+  <h2 id="consent-titel">Cookie-Einstellungen</h2>
+  <p id="consent-text">Der Browser speichert Ihren Warenkorb und Ihre Auswahl. Wenn Sie Statistik erlauben, wird die Analyse im Browser simuliert. Ihre Einwilligung können Sie jederzeit über „Cookie-Einstellungen“ im Fußbereich ändern oder widerrufen. Details finden Sie in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+  <div class="choice"><input type="checkbox" id="consent-notwendig" checked disabled><label for="consent-notwendig"><strong>Notwendig</strong> (immer aktiv): Warenkorb und Ihre Auswahl</label></div>
+  <div class="choice"><input type="checkbox" id="consent-statistik"><label for="consent-statistik"><strong>Statistik</strong> (Demo): Die Analyse wird nur im Browser simuliert. Es werden keine Daten übertragen.</label></div>
   <div class="consent-actions">
     <button type="button" class="btn btn-ghost" data-consent-none>Nur notwendige</button>
     <button type="button" class="btn btn-ghost" data-consent-save>Auswahl speichern</button>

@@ -29,13 +29,13 @@
 
 <div class="wrap">
   <div class="page-head"><h1>Kasse</h1>
-  <p class="lead">Demo-Kasse: Es werden keine Zahlungsdaten abgefragt und keine Bestellung ausgeführt.</p></div>
+  <p class="lead">Hier können Sie ausprobieren, wie eine Bestellung abläuft. Die Kasse fragt keine Zahlungsdaten ab und löst keine echte Bestellung aus.</p></div>
   <div class="grid grid-2" style="align-items:start">
     <section class="card" aria-labelledby="uebersicht-titel">
       <h2 id="uebersicht-titel" style="margin-top:0">Ihre Bestellung</h2>
       <p id="order-empty" hidden>Ihr Warenkorb ist leer. <a href="shop.html">Zurück zum Shop</a></p>
       <ul id="order-items"></ul>
-      <p class="cart-total" style="text-align:left">Gesamt: <span id="order-sum">0,00&nbsp;€</span></p>
+      <p class="cart-total" style="text-align:left">Summe: <span id="order-sum">0,00&nbsp;€</span></p>
       <p class="small muted">Inklusive 20&nbsp;% USt. Unternehmen mit gültiger UID aus anderen EU-Staaten erhalten eine Rechnung ohne USt. (Reverse Charge).</p>
       <p><a href="shop.html#warenkorb">Warenkorb bearbeiten</a></p>
     </section>
@@ -46,7 +46,7 @@
       <p class="required-note">Alle Felder sind Pflichtfelder, sofern nicht „optional“ angegeben ist.</p>
       <div class="field"><label for="vorname">Vorname</label><input type="text" id="vorname" name="vorname" autocomplete="given-name" required aria-describedby="vorname-fehler"><p class="field-error" id="vorname-fehler"></p></div>
       <div class="field"><label for="nachname">Nachname</label><input type="text" id="nachname" name="nachname" autocomplete="family-name" required aria-describedby="nachname-fehler"><p class="field-error" id="nachname-fehler"></p></div>
-      <div class="field"><label for="email">E-Mail-Adresse</label><span class="hint" id="email-hinweis">An diese Adresse senden wir Rechnung und Zugangsdaten.</span><input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hinweis email-fehler"><p class="field-error" id="email-fehler"></p></div>
+      <div class="field"><label for="email">E-Mail-Adresse</label><span class="hint" id="email-hinweis">An diese Adresse würden wir Rechnung und Zugangsdaten senden. In der Demo wird keine E-Mail versendet.</span><input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hinweis email-fehler"><p class="field-error" id="email-fehler"></p></div>
       <div class="field"><label for="land">Land</label>
         <select id="land" name="land" autocomplete="country-name" required aria-describedby="land-fehler">
           <option value="">Bitte wählen</option><option>Österreich</option><option>Deutschland</option><option>Schweiz</option><option>Anderer EU-Staat</option>
@@ -73,9 +73,9 @@
       <p><button type="submit" class="btn btn-accent">Zahlungspflichtig bestellen</button></p>
     </form>
     <div id="kasse-erfolg" class="success" tabindex="-1" hidden>
-      <h2>Vielen Dank – Demo-Bestellung abgeschlossen</h2>
-      <p>Bestellnummer: <strong data-order-nr></strong></p>
-      <p>Da es sich um ein Studienprojekt handelt, wurde keine Bestellung ausgeführt, keine Zahlung ausgelöst und keine E-Mail versendet. Ihre Eingaben wurden nicht gespeichert.</p>
+      <h2>Demo-Bestellung abgeschlossen</h2>
+      <p>Demo-Bestellnummer: <strong data-order-nr></strong></p>
+      <p>Die Bestellung wurde nur simuliert. Es wurde keine Bestellung ausgeführt, keine Zahlung ausgelöst und keine E-Mail versendet. Ihre Eingaben wurden nicht gespeichert. Der Warenkorb ist jetzt leer.</p>
       <p><a href="index.html">Zur Startseite</a></p>
     </div>
     </div>
@@ -88,7 +88,7 @@
     <div class="footer-grid">
       <div>
         <h2>Quendel Software GmbH</h2>
-        <p>Zeiterfassung und Projektabrechnung für Selbstständige und kleine Teams – entwickelt in Wien.</p>
+        <p>Zeiterfassung und Projektabrechnung für Selbstständige und kleine Teams. Entwickelt in Wien.</p>
         <p>Beispielgasse 12/3<br>1040 Wien, Österreich</p>
       </div>
       <nav aria-label="Rechtliches">
@@ -117,10 +117,10 @@
 </footer>
 <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
 <dialog class="consent" id="consent-dialog" aria-labelledby="consent-titel" aria-describedby="consent-text">
-  <h2 id="consent-titel">Ihre Privatsphäre-Einstellungen</h2>
-  <p id="consent-text">Wir speichern technisch notwendige Informationen (Warenkorb, diese Auswahl) in Ihrem Browser. Mit Ihrer Einwilligung nutzen wir zusätzlich ein datensparsames Statistik-Tool, um unseren Shop zu verbessern. Die Einwilligung können Sie jederzeit über „Cookie-Einstellungen“ im Fußbereich widerrufen. Details in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
-  <div class="choice"><input type="checkbox" id="consent-notwendig" checked disabled><label for="consent-notwendig"><strong>Notwendig</strong> – immer aktiv (Warenkorb, Einwilligungsstatus)</label></div>
-  <div class="choice"><input type="checkbox" id="consent-statistik"><label for="consent-statistik"><strong>Statistik</strong> – anonymisierte Reichweitenmessung (Demo, keine Datenübertragung)</label></div>
+  <h2 id="consent-titel">Cookie-Einstellungen</h2>
+  <p id="consent-text">Der Browser speichert Ihren Warenkorb und Ihre Auswahl. Wenn Sie Statistik erlauben, wird die Analyse im Browser simuliert. Ihre Einwilligung können Sie jederzeit über „Cookie-Einstellungen“ im Fußbereich ändern oder widerrufen. Details finden Sie in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+  <div class="choice"><input type="checkbox" id="consent-notwendig" checked disabled><label for="consent-notwendig"><strong>Notwendig</strong> (immer aktiv): Warenkorb und Ihre Auswahl</label></div>
+  <div class="choice"><input type="checkbox" id="consent-statistik"><label for="consent-statistik"><strong>Statistik</strong> (Demo): Die Analyse wird nur im Browser simuliert. Es werden keine Daten übertragen.</label></div>
   <div class="consent-actions">
     <button type="button" class="btn btn-ghost" data-consent-none>Nur notwendige</button>
     <button type="button" class="btn btn-ghost" data-consent-save>Auswahl speichern</button>
