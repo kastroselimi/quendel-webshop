@@ -19,8 +19,8 @@
   var products = {
     pro:      { name: "Quendel Pro",  cycle: true,  price: { m: 7.90, y: 79.00 }, min: 1 },
     team:     { name: "Quendel Team", cycle: true,  price: { m: 6.50, y: 65.00 }, min: 3, perSeat: true },
-    desktop:  { name: "Quendel Desktop (Einmalkauf)", cycle: false, price: { once: 119.00 }, min: 1 },
-    workshop: { name: "Einrichtungs-Workshop, 60 Min. online", cycle: false, price: { once: 149.00 }, min: 1 }
+    desktop:  { name: "Quendel Desktop", cycle: false, price: { once: 119.00 }, min: 1 },
+    workshop: { name: "Einrichtungs-Workshop", cycle: false, price: { once: 149.00 }, min: 1 }
   };
   var cycleNames = { m: "monatlich", y: "jährlich", once: "einmalig" };
   var eur = new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR" });
@@ -80,7 +80,7 @@
     });
     document.querySelectorAll("[data-price-unit]").forEach(function (el) {
       var per = el.getAttribute("data-price-unit");
-      el.textContent = (per === "seat" ? "pro Person und " : "pro ") + (cyc === "m" ? "Monat" : "Jahr") + ", inkl. 20 % USt." + (cyc === "y" ? " – 2 Monate gratis" : "");
+      el.textContent = (per === "seat" ? "pro Person und " : "pro ") + (cyc === "m" ? "Monat" : "Jahr") + ", inkl. 20 % USt." + (cyc === "y" ? " (2 Monate gratis)" : "");
     });
   }
   function addToCart(id) {
@@ -219,7 +219,7 @@
     } else {
       c.forEach(function (it) {
         var li = document.createElement("li");
-        li.textContent = itemLabel(it) + " – " + cycleNames[it.cycle] + ": " + eur.format(linePrice(it));
+        li.textContent = itemLabel(it) + ", " + cycleNames[it.cycle] + ": " + eur.format(linePrice(it));
         list.appendChild(li);
       });
       sum.textContent = eur.format(cartTotal(c));
